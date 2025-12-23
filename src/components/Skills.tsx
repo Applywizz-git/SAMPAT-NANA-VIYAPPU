@@ -194,9 +194,9 @@ const Skills: React.FC = () => {
               onClick={() => setActiveCategory(index)}
               whileHover={{ scale: 1.05, y: -2 }}
               whileTap={{ scale: 0.95 }}
-              className={`px - 4 py - 2 rounded - full font - medium transition - all duration - 300 ${activeCategory === index
-                  ? `bg-gradient-to-r ${getColorClasses(category.color).bg} text-white shadow-lg`
-                  : 'bg-white dark:bg-neutral-800 text-neutral-600 dark:text-neutral-300 hover:text-neutral-900 dark:hover:text-white shadow-md hover:shadow-lg'
+              className={`px-4 py-2 rounded-full font-medium transition-all duration-300 ${activeCategory === index
+                ? `bg-gradient-to-r ${getColorClasses(category.color).bg} text-white shadow-lg`
+                : 'bg-white dark:bg-neutral-800 text-neutral-600 dark:text-neutral-300 hover:text-neutral-900 dark:hover:text-white shadow-md hover:shadow-lg'
                 } `}
             >
               {category.title}
@@ -223,14 +223,14 @@ const Skills: React.FC = () => {
                   y: -5,
                   boxShadow: '0 20px 40px rgba(0,0,0,0.1)',
                 }}
-                className={`bg - white / 80 dark: bg - neutral - 800 / 80 backdrop - blur - sm p - 6 rounded - 2xl border ${colorClasses.border} ${colorClasses.hover} shadow - lg transition - all duration - 300 group`}
+                className={`bg-white/80 dark:bg-neutral-800/80 backdrop-blur-sm p-6 rounded-2xl border ${colorClasses.border} ${colorClasses.hover} shadow-lg transition-all duration-300 group`}
               >
                 <div className="flex items-center justify-between mb-4">
                   <div className="flex items-center">
-                    <div className={`p - 2 rounded - lg bg - gradient - to - r ${colorClasses.bg} text - white mr - 4 group - hover: scale - 110 transition - transform duration - 300`}>
+                    <div className={`p-2 rounded-lg bg-gradient-to-r ${colorClasses.bg} text-white mr-4 group-hover:scale-110 transition-transform duration-300`}>
                       <skill.icon className="w-5 h-5" />
                     </div>
-                    <h3 className={`font - semibold ${colorClasses.text} group - hover: scale - 105 transition - transform duration - 300`}>
+                    <h3 className={`font-semibold ${colorClasses.text} group-hover:scale-105 transition-transform duration-300`}>
                       {skill.name}
                     </h3>
                   </div>

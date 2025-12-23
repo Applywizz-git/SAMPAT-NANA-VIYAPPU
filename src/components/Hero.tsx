@@ -145,7 +145,7 @@ const Hero: React.FC = () => {
                 </div>
                 <div className="w-full h-full flex items-center justify-center">
                   <img
-                    src="/profileimage.jpg"
+                    src="/profileimage.png"
                     alt="Sampat Nana Viyappu"
                     className="w-full h-full object-cover"
                   />

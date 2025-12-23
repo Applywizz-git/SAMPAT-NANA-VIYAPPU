@@ -35,7 +35,7 @@ const Projects: React.FC = () => {
         'Assessed reversal cases using SQL extracts, device/IP signals and review logs to identify misinterpreted indicators, reducing avoidable reversals by 16%.',
       longDescription:
         'Evaluated risk-engine thresholds through Excel and Power BI tests against historical cases, improving decision consistency in high-volume queues. Clarified evidence requirements and review logic in case-management workflows, reducing repeated decision defects.',
-      image: '/featured_project_bg.png',
+      image: '/project-mrr.png?v=2',
       technologies: ['SQL', 'Excel', 'Power BI'],
       features: [
         'Reduced avoidable reversals by 16%',
@@ -51,7 +51,7 @@ const Projects: React.FC = () => {
         'Reviewed employee-submitted cases to identify recurring behavioral concerns, categorizing them into structured themes and spotting early indicators of misuse.',
       longDescription:
         'Documented case narratives with validated evidence and performed escalation assessments to determine severity. Analyzed trend frequency, sentiment indicators, and cross-pattern correlations in Excel, producing insights that supported updates to internal review processes and reduced repeated escalations.',
-      image: '/featured_project_bg.png',
+      image: '/project-pattern.png?v=2',
       technologies: ['Excel', 'Data Analysis', 'Process Improvement'],
       features: [
         'Identified recurring behavioral concerns',
@@ -67,7 +67,7 @@ const Projects: React.FC = () => {
         'Reviewed defect cases by comparing investigator decisions with device fingerprints, IP activity and anomaly indicators, isolating gaps that contributed to false-negative outcomes.',
       longDescription:
         'Analyzed historical case patterns in Excel to guide refinements in trigger behavior for higher-risk transactions. Strengthened review consistency by documenting required behavioral checks and evidence points for Spider workflows.',
-      image: '/featured_project_bg.png',
+      image: '/project-spider.png?v=2',
       technologies: ['Excel', 'Device Fingerprinting', 'IP Analysis'],
       features: [
         'Isolated gaps in false-negative outcomes',

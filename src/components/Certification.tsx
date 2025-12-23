@@ -24,42 +24,42 @@ const Certification: React.FC = () => {
       title: 'Fraud Prevention and Detection',
       organization: 'LinkedIn Learning',
       date: 'Obtained',
-      logo: '/featured_project_bg.png', // Using generic background as logo placeholder if specific logo not available
+      logo: '/cert-fraud.png', // Using generic background as logo placeholder if specific logo not available
       color: 'primary'
     },
     {
       title: 'Anti-Money Laundering Foundations',
       organization: 'LinkedIn Learning',
       date: 'Obtained',
-      logo: '/featured_project_bg.png',
+      logo: '/cert-aml.png',
       color: 'accent'
     },
     {
       title: 'Financial Crime Compliance Essentials',
       organization: 'Coursera',
       date: 'Obtained',
-      logo: '/featured_project_bg.png',
+      logo: '/cert-fcc.png',
       color: 'muted'
     },
     {
       title: 'SQL for Data Analysis',
       organization: 'Coursera',
       date: 'Obtained',
-      logo: '/featured_project_bg.png',
+      logo: '/cert-sql.png',
       color: 'secondary'
     },
     {
       title: 'Python for Data Analytics',
       organization: 'Coursera',
       date: 'Obtained',
-      logo: '/featured_project_bg.png',
+      logo: '/cert-python.png',
       color: 'primary'
     },
     {
       title: 'Data Visualization with Power BI',
       organization: 'LinkedIn Learning',
       date: 'Obtained',
-      logo: '/featured_project_bg.png',
+      logo: '/cert-powerbi.png',
       color: 'accent'
     }
   ];

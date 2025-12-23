@@ -52,11 +52,10 @@ const Header: React.FC<HeaderProps> = ({ darkMode, toggleDarkMode }) => {
         initial={{ y: -100, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.8, delay: 0.2 }}
-        className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
-          isScrolled
+        className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${isScrolled
             ? 'backdrop-blur-md bg-white/10 dark:bg-neutral-900/10 shadow-lg'
             : 'bg-transparent'
-        }`}
+          }`}
       >
         <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16 md:h-20">
@@ -67,7 +66,7 @@ const Header: React.FC<HeaderProps> = ({ darkMode, toggleDarkMode }) => {
               className="flex-shrink-0"
             >
               <h1 className="text-xl md:text-2xl font-display font-bold text-neutral-900 dark:text-white">
-                RR
+                SNV
               </h1>
             </motion.div>
 
@@ -79,11 +78,10 @@ const Header: React.FC<HeaderProps> = ({ darkMode, toggleDarkMode }) => {
                   onClick={() => scrollToSection(item.id)}
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
-                  className={`relative px-3 py-2 text-sm font-medium transition-colors duration-200 ${
-                    activeSection === item.id
+                  className={`relative px-3 py-2 text-sm font-medium transition-colors duration-200 ${activeSection === item.id
                       ? 'text-primary-400'
                       : 'text-neutral-700 dark:text-neutral-300 hover:text-primary-400'
-                  }`}
+                    }`}
                 >
                   {item.name}
                   {activeSection === item.id && (
@@ -96,7 +94,7 @@ const Header: React.FC<HeaderProps> = ({ darkMode, toggleDarkMode }) => {
                   )}
                 </motion.button>
               ))}
-              
+
               {/* Theme Toggle */}
               <motion.button
                 onClick={toggleDarkMode}
@@ -120,7 +118,7 @@ const Header: React.FC<HeaderProps> = ({ darkMode, toggleDarkMode }) => {
               >
                 {darkMode ? <Sun size={16} /> : <Moon size={16} />}
               </motion.button>
-              
+
               <motion.button
                 onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
                 whileHover={{ scale: 1.05 }}
